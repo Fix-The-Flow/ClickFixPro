@@ -1,0 +1,29 @@
+{
+  "name": "clickfixpro",
+  "version": "1.0.0",
+  "description": "Click, Fix, Pro - Your instant troubleshooting companion with expert guides and premium resources",
+  "homepage": "https://clickfixpro.online",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["troubleshooting", "repair", "diy", "ebooks", "clickfixpro", "online-help"],
+  "author": "ClickFixPro Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clickfixpro/app"
+  },
+  "bugs": {
+    "url": "https://clickfixpro.online/support"
+  },
+  "dependencies": {
+    "concurrently": "^7.6.0",
+    "nodemon": "^2.0.22"
+  }
+}

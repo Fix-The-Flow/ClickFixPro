@@ -1,0 +1,586 @@
+[
+  {
+    "title": "Cat Won't Use Litter Box",
+    "category": "Pet Care",
+    "problem": "Your cat is avoiding the litter box and having accidents around the house",
+    "difficulty": "Easy",
+    "estimatedTime": "30 minutes setup, ongoing maintenance",
+    "toolsRequired": ["New litter", "Cleaning supplies", "Extra litter boxes"],
+    "tags": ["cat", "litter", "behavior", "hygiene"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Don't worry, pet parent! Most litter box issues are easy fixes. Your kitty isn't being naughty - they're just trying to tell you something! Let's solve this together. 🐱💕",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Rule Out Medical Issues",
+        "description": "Schedule a vet visit to ensure your cat doesn't have a urinary tract infection or other health problem causing the behavior.",
+        "tips": ["UTIs are common in cats", "Note frequency and location of accidents", "Bring a urine sample if possible"],
+        "warningNote": "Never punish a cat for litter box accidents - there's always an underlying reason",
+        "severity": "high",
+        "mascotTip": "First things first - let's make sure your furry friend is feeling okay! Health issues are the #1 cause of litter box problems. Better safe than sorry! 🏥"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Deep Clean the Litter Box",
+        "description": "Completely empty and scrub the litter box with unscented soap. Rinse thoroughly and dry completely.",
+        "tips": ["Use enzyme cleaners for odor elimination", "Avoid ammonia-based cleaners", "Replace old boxes if plastic is scratched"],
+        "warningNote": "Cats have incredibly sensitive noses - any lingering odors can cause avoidance",
+        "severity": "low",
+        "mascotTip": "Time for a spa day for the litter box! Your cat's nose is 14 times stronger than yours, so what seems clean to us might still smell icky to them. Let's make it perfect! ✨"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Try Different Litter Types",
+        "description": "Experiment with unscented, clumping clay litter. Most cats prefer fine-grain textures similar to sand.",
+        "tips": ["Introduce new litter gradually", "Avoid scented or crystal litters initially", "Keep litter 2-3 inches deep"],
+        "warningNote": "Sudden litter changes can cause more avoidance - transition slowly",
+        "severity": "low",
+        "mascotTip": "Cats are picky about their bathroom experience - just like us! Think of it as finding the perfect toilet paper. Most kitties love the feel of fine, sandy litter between their toes. 🏖️"
+      }
+    ]
+  },
+  {
+    "title": "Dog Pulling on Leash",
+    "category": "Pet Care", 
+    "problem": "Your dog pulls constantly during walks, making the experience stressful for both of you",
+    "difficulty": "Medium",
+    "estimatedTime": "2-4 weeks of consistent training",
+    "toolsRequired": ["Proper collar or harness", "High-value treats", "Patience"],
+    "tags": ["dog", "training", "walking", "behavior"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Walking should be fun for both of you! Your pup isn't trying to be difficult - they're just excited about the world. With patience and consistency, we'll turn this into enjoyable bonding time! 🚶‍♀️🐕",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Choose the Right Equipment",
+        "description": "Use a front-clip harness or head collar that discourages pulling by redirecting your dog's forward momentum.",
+        "tips": ["Avoid choke or prong collars", "Ensure proper fit - you should fit 2 fingers under the harness", "Let your dog get used to new equipment at home first"],
+        "warningNote": "Never use punishment-based training methods - they can increase anxiety and aggression",
+        "severity": "medium",
+        "mascotTip": "Think of this as getting your pup the right 'walking outfit'! A front-clip harness works like power steering for dogs - it makes guiding them so much easier! 🦮"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Practice 'Stop and Wait'",
+        "description": "The moment your dog starts pulling, stop moving completely. Wait until they return to your side or the leash becomes loose, then praise and continue.",
+        "tips": ["Be absolutely consistent - every single time", "Bring extra time for walks during training", "Use a happy, encouraging voice when they return"],
+        "warningNote": "This method requires patience - some dogs test boundaries for weeks before understanding",
+        "severity": "low",
+        "mascotTip": "You're becoming a human tree! 🌳 Dogs learn that pulling gets them nowhere, but staying close gets them everywhere they want to go. Your consistency is the key to success!"
+      }
+    ]
+  },
+  {
+    "title": "Car Makes Squealing Noise When Starting",
+    "category": "Automotive",
+    "problem": "Your car makes a high-pitched squealing or screeching sound when you start the engine",
+    "difficulty": "Medium", 
+    "estimatedTime": "45-90 minutes diagnosis",
+    "toolsRequired": ["Flashlight", "Basic tools", "Possibly new belt"],
+    "tags": ["car", "engine", "noise", "belt"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "That squealing sound is your car's way of asking for help! Don't worry - this is usually a simple fix. Let's get your ride purring like a happy cat again! 🚗😊",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Locate the Source of the Squeal",
+        "description": "Pop the hood and identify if the sound comes from the serpentine belt area, alternator, or other engine components.",
+        "tips": ["Have someone else start the car while you listen", "Use a stethoscope or long screwdriver to isolate sounds", "Look for obvious belt damage or looseness"],
+        "warningNote": "Keep hands and loose clothing away from moving parts while engine is running",
+        "severity": "high",
+        "mascotTip": "Time to play detective! 🔍 Most squealing comes from belts that are either loose, worn, or need adjustment. Think of it like a guitar string that needs tuning!"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Inspect the Serpentine Belt",
+        "description": "Check the belt for cracks, fraying, glazing, or missing pieces. A healthy belt should be flexible and have visible tread patterns.",
+        "tips": ["Look for shiny, glazed surfaces", "Check belt tension - should have about 1/2 inch play", "Note any missing chunks or deep cracks"],
+        "warningNote": "A broken serpentine belt will cause multiple systems to fail - replace immediately if damaged",
+        "severity": "high",
+        "mascotTip": "Your serpentine belt is like the superhero of your engine - it powers everything! If it looks tired and worn out, it's time for a replacement. Better safe than stranded! 🦸‍♂️"
+      }
+    ]
+  },
+  {
+    "title": "Houseplant Leaves Turning Yellow",
+    "category": "Garden & Plants",
+    "problem": "Your beloved houseplant's leaves are yellowing and possibly dropping off",
+    "difficulty": "Easy",
+    "estimatedTime": "20-30 minutes assessment, ongoing care adjustments", 
+    "toolsRequired": ["Moisture meter (or finger)", "Well-draining potting soil", "Appropriate fertilizer"],
+    "tags": ["plants", "indoor", "yellowing", "care"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Don't panic, plant parent! Yellow leaves are your plant's way of communicating. Most of the time, it's just asking for a small change in care. Let's help your green friend thrive! 🌱💚",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Soil Moisture",
+        "description": "Stick your finger 2 inches into the soil. Most yellowing is caused by overwatering - the soil should be moist but not waterlogged.",
+        "tips": ["Different plants have different water needs", "Check drainage holes for standing water", "Consider the season - plants need less water in winter"],
+        "warningNote": "Overwatering kills more houseplants than underwatering - when in doubt, wait",
+        "severity": "medium",
+        "mascotTip": "Your finger is the best moisture meter! 👆 Think of it like checking if cookies are done - you want moist but not soggy. Most plants prefer a 'wring-out-sponge' level of dampness!"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Evaluate Light Conditions",
+        "description": "Ensure your plant is getting appropriate light for its species. Too little light often causes yellowing from the bottom up.",
+        "tips": ["Most houseplants prefer bright, indirect light", "Rotate plants weekly for even growth", "Consider grow lights for dark spaces"],
+        "warningNote": "Sudden changes in light can shock plants - make adjustments gradually",
+        "severity": "low",
+        "mascotTip": "Plants are like people - some love sunbathing, others prefer shade! 🌞 Check your plant's 'personality' and give it the lighting it craves. A happy plant is a green plant!"
+      }
+    ]
+  },
+  {
+    "title": "Smartphone Screen Won't Turn On",
+    "category": "Electronics",
+    "problem": "Your phone appears to be on but the screen stays black, or it won't respond to touch",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["Charger", "Computer (optional)", "Soft cloth"],
+    "tags": ["phone", "screen", "black", "repair"],
+    "isPremium": false,
+    "severity": "medium", 
+    "mascotTip": "A black screen doesn't mean your phone is gone forever! Like sometimes we need a good stretch after sitting too long, phones sometimes just need a proper restart. Let's wake it up! 📱⚡",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Force Restart Your Phone",
+        "description": "Perform a hard reset by holding specific button combinations for your phone model (usually power + volume down for 10-15 seconds).",
+        "tips": ["iPhone: Power + Volume Down", "Samsung: Power + Volume Down", "Look up your specific model if unsure"],
+        "warningNote": "This won't delete your data - it's like rebooting a computer",
+        "severity": "low",
+        "mascotTip": "Think of this as giving your phone some smelling salts! 💨 Sometimes the software just gets confused and needs a firm 'wake up call' to get back to normal!"
+      }
+    ]
+  },
+  {
+    "title": "Kitchen Sink Sprayer Not Working",
+    "category": "DIY & Home",
+    "problem": "Your kitchen sink's pull-out sprayer has low pressure, won't switch modes, or doesn't work at all",
+    "difficulty": "Easy",
+    "estimatedTime": "20-45 minutes",
+    "toolsRequired": ["Vinegar", "Old toothbrush", "Needle or paperclip", "Pliers"],
+    "tags": ["kitchen", "sink", "sprayer", "plumbing"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Sprayer troubles are usually just mineral buildup playing hide-and-seek in your faucet! No need to call a plumber yet - we can fix this with items from your kitchen! 🚿✨",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean the Sprayer Head",
+        "description": "Remove mineral deposits by soaking the sprayer head in white vinegar for 2-4 hours, then scrub with an old toothbrush.",
+        "tips": ["Use a plastic bag filled with vinegar secured with rubber band", "Poke individual holes with a needle", "Run water through after cleaning"],
+        "warningNote": "Be gentle with the sprayer mechanism - forcing it can cause permanent damage",
+        "severity": "low",
+        "mascotTip": "Mineral deposits are like tiny rock concerts happening in your sprayer holes! 🎸 Vinegar is the bouncer that kicks them out. Science is so cool!"
+      }
+    ]
+  },
+  {
+    "title": "WiFi Router Keeps Disconnecting",
+    "category": "Electronics", 
+    "problem": "Your internet connection drops frequently, requiring router restarts or device reconnections",
+    "difficulty": "Medium",
+    "estimatedTime": "1-2 hours troubleshooting",
+    "toolsRequired": ["Access to router", "Ethernet cable", "Computer or phone"],
+    "tags": ["wifi", "router", "internet", "connectivity"],
+    "isPremium": true,
+    "severity": "medium",
+    "mascotTip": "Intermittent WiFi is like having a friend who keeps hanging up on you! 📞 Don't worry - most connection issues have simple solutions. Let's get you back online reliably!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check for Overheating",
+        "description": "Feel if your router is hot to the touch. Overheating is a common cause of disconnections, especially in summer.",
+        "tips": ["Ensure router has proper ventilation", "Clean dust from vents", "Keep away from heat sources", "Consider a cooling fan"],
+        "warningNote": "Never use compressed air on a powered router - turn it off first",
+        "severity": "medium",
+        "mascotTip": "Routers are like little computers that get cranky when they're too hot! 🥵 Just like you might get sluggish on a hot day, routers need to stay cool to work their best!"
+      }
+    ]
+  },
+  {
+    "title": "Toilet Won't Stop Running",
+    "category": "DIY & Home",
+    "problem": "Your toilet keeps running water continuously after flushing, wasting water and money",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Pliers", "New flapper or chain (possibly)"],
+    "tags": ["toilet", "plumbing", "water", "running"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A running toilet is like a leaky faucet that forgot to turn off! 🚽 Don't worry - most toilet fixes are surprisingly simple. Let's stop that water waste and save you money!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Chain Length",
+        "description": "Remove the toilet tank lid and ensure the chain connecting the flush handle to the flapper is the right length - not too tight or too loose.",
+        "tips": ["Chain should have slight slack when flapper is closed", "Adjust by moving chain to different holes in the arm", "Replace if chain is broken"],
+        "warningNote": "Be careful not to drop small parts into the toilet bowl",
+        "severity": "low",
+        "mascotTip": "The chain is like your toilet's puppet string! 🎭 If it's too tight, the flapper can't close. Too loose, and it won't lift properly. Goldilocks had the right idea - it needs to be just right!"
+      }
+    ]
+  },
+  {
+    "title": "Bread Won't Rise",
+    "category": "Cooking & Kitchen",
+    "problem": "Your homemade bread dough isn't rising, leaving you with dense, flat loaves",
+    "difficulty": "Medium",
+    "estimatedTime": "2-6 hours (including rise time)",
+    "toolsRequired": ["Fresh yeast", "Thermometer", "Warm location"],
+    "tags": ["bread", "baking", "yeast", "rising"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Bread making is part science, part magic! 🍞✨ When dough won't rise, it's usually the yeast having a bad day. Let's figure out what's going on and get that dough fluffy!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Test Your Yeast",
+        "description": "Mix a small amount of yeast with warm water (100-110°F) and a pinch of sugar. It should foam within 5-10 minutes.",
+        "tips": ["Water too hot kills yeast", "Water too cold won't activate it", "Fresh yeast should smell pleasant, not sour"],
+        "warningNote": "Expired yeast won't work no matter what you do - check expiration dates",
+        "severity": "medium",
+        "mascotTip": "Yeast are tiny living creatures that need the perfect spa conditions! 🛁 Too hot and you'll cook them, too cold and they'll just sleep. Think baby bath water temperature!"
+      }
+    ]
+  },
+  {
+    "title": "Computer Running Very Slowly",
+    "category": "Electronics",
+    "problem": "Your computer takes forever to start up, open programs, or complete simple tasks",
+    "difficulty": "Medium",
+    "estimatedTime": "1-3 hours",
+    "toolsRequired": ["Access to computer settings", "External storage (optional)"],
+    "tags": ["computer", "slow", "performance", "cleanup"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A slow computer is like a cluttered closet - everything takes forever to find! 🐌💻 Let's declutter and speed things up. Your computer will thank you!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Available Storage Space",
+        "description": "Ensure you have at least 10-15% of your hard drive space free. Full drives dramatically slow down computers.",
+        "tips": ["Delete old downloads and temporary files", "Move photos/videos to external storage", "Empty trash/recycle bin"],
+        "warningNote": "Don't delete files you're unsure about - move them to external storage first",
+        "severity": "low",
+        "mascotTip": "Computers need breathing room just like we do! 🫁 When storage is full, your computer has to work extra hard to find space for new stuff. It's like trying to fit into jeans that are too tight!"
+      }
+    ]
+  },
+  {
+    "title": "Garden Plants Wilting Despite Watering",
+    "category": "Garden & Plants",
+    "problem": "Your outdoor plants look droopy and sad even though you've been watering them regularly",
+    "difficulty": "Easy",
+    "estimatedTime": "30-60 minutes assessment",
+    "toolsRequired": ["Garden trowel", "Mulch", "Shade cloth (optional)"],
+    "tags": ["garden", "wilting", "plants", "outdoor"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Plants can be as dramatic as teenagers sometimes! 🎭🌱 Just because they look thirsty doesn't mean they need more water. Let's detective work this mystery!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Soil Drainage",
+        "description": "Dig a small hole near the plant roots. If water pools and doesn't drain within a few hours, you have drainage issues.",
+        "tips": ["Poor drainage can cause root rot", "Add compost or sand to improve drainage", "Consider raised beds for problem areas"],
+        "warningNote": "Overwatering kills more plants than underwatering",
+        "severity": "medium",
+        "mascotTip": "Plants hate wet feet just like you do! 👠💧 If their roots are sitting in soggy soil, they can't breathe properly. Think of it like plant pneumonia!"
+      }
+    ]
+  },
+  {
+    "title": "Coffee Maker Not Brewing Properly",
+    "category": "Cooking & Kitchen",
+    "problem": "Your coffee maker is producing weak coffee, taking too long to brew, or not working at all",
+    "difficulty": "Easy",
+    "estimatedTime": "45-60 minutes",
+    "toolsRequired": ["White vinegar", "Water", "Coffee filters"],
+    "tags": ["coffee", "brewing", "appliance", "kitchen"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Bad coffee is a crime against humanity! ☕😱 But don't panic - most coffee maker issues are just mineral buildup being a party pooper. Let's fix this caffeinated crisis!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Descale Your Coffee Maker",
+        "description": "Run a mixture of equal parts white vinegar and water through a complete brew cycle, then run 2-3 cycles with just water to rinse.",
+        "tips": ["Do this monthly in hard water areas", "Use coffee maker cleaning solution if preferred", "Clean the carafe and filter basket separately"],
+        "warningNote": "Never use soap inside the coffee maker - it can leave residue that affects taste",
+        "severity": "low",
+        "mascotTip": "Mineral deposits are like tiny rock concerts in your coffee maker! 🎸 They love to party but really mess up the water flow. Vinegar is the bouncer that kicks them out!"
+      }
+    ]
+  },
+  {
+    "title": "Car Won't Start (Engine Won't Turn Over)",
+    "category": "Automotive",
+    "problem": "You turn the key or press the start button, but nothing happens - no engine sound at all",
+    "difficulty": "Medium",
+    "estimatedTime": "30-90 minutes",
+    "toolsRequired": ["Jumper cables", "Another vehicle", "Basic tools"],
+    "tags": ["car", "starting", "battery", "engine"],
+    "isPremium": false,
+    "severity": "high",
+    "mascotTip": "A car that won't start is like trying to wake up before coffee! ☕🚗 Usually it's just the battery taking a nap. Let's diagnose this and get you moving!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Dashboard Lights",
+        "description": "Turn the key to the 'on' position without starting. If dashboard lights are dim or don't come on, it's likely a dead battery.",
+        "tips": ["Headlights will also be dim or won't work", "Interior lights might be weak", "Radio won't turn on"],
+        "warningNote": "If you hear clicking sounds, don't keep trying to start - you might damage the starter",
+        "severity": "medium",
+        "mascotTip": "Your dashboard is like your car's mood ring! 💍✨ If the lights are dim or missing, your car is basically saying 'I'm too tired to wake up right now!'"
+      }
+    ]
+  },
+  {
+    "title": "Washing Machine Won't Drain",
+    "category": "Home Repair",
+    "problem": "Washing machine completes cycle but water remains in drum",
+    "difficulty": "Medium",
+    "estimatedTime": "45-75 minutes",
+    "toolsRequired": ["Bucket", "Towels", "Pliers", "Flashlight"],
+    "tags": ["washing machine", "plumbing", "drainage", "appliance"],
+    "isPremium": false,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Safety First",
+        "description": "Unplug washing machine and turn off water supply valves before starting any work.",
+        "tips": ["Wait for machine to finish any cycle", "Have towels ready for spills"],
+        "warningNote": "Water and electricity don't mix - always disconnect power first"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Drain Hose",
+        "description": "Inspect drain hose for kinks, clogs, or improper installation. Ensure it's not too far into standpipe.",
+        "tips": ["Hose should go only 4-6 inches into drain", "Check for lint buildup", "Look for sharp bends"],
+        "warningNote": "Don't force straightening kinked hoses - they may crack"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Clean Drain Filter",
+        "description": "Locate and clean the drain filter (usually front-bottom of machine). Remove debris and lint.",
+        "tips": ["Place bucket underneath first", "Turn filter counterclockwise", "Clean with old toothbrush"],
+        "warningNote": "Hot water may pour out when opening filter"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Test Drain Pump",
+        "description": "Run empty cycle to test if water drains properly after cleaning. Listen for unusual pump noises.",
+        "tips": ["Start with short cycle", "Monitor throughout process", "Check for leaks"],
+        "warningNote": "If pump makes grinding noises, it may need professional repair"
+      }
+    ]
+  },
+  {
+    "title": "Garden Plants Yellowing",
+    "category": "Gardening",
+    "problem": "Plant leaves are turning yellow and may be falling off",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes assessment",
+    "toolsRequired": ["Soil pH tester", "Watering can", "Pruning shears"],
+    "tags": ["gardening", "plants", "yellowing", "plant care"],
+    "isPremium": false,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Assess Watering",
+        "description": "Check soil moisture 2 inches deep. Yellow leaves often indicate over or under-watering.",
+        "tips": ["Stick finger into soil", "Check drainage holes", "Look for soggy vs dry soil"],
+        "warningNote": "Overwatering is more common than underwatering"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Examine Light Conditions",
+        "description": "Ensure plant is receiving appropriate light for its type. Too much or too little can cause yellowing.",
+        "tips": ["Research specific plant needs", "Observe light patterns throughout day", "Consider seasonal changes"],
+        "warningNote": "Moving plants suddenly can shock them"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Check for Pests",
+        "description": "Look under leaves and on stems for insects, eggs, or pest damage that might cause stress.",
+        "tips": ["Use magnifying glass if needed", "Check for sticky honeydew", "Look for small holes"],
+        "warningNote": "Some pesticides can harm beneficial insects"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Test Soil and Fertilize",
+        "description": "Test soil pH and nutrient levels. Yellow leaves may indicate nitrogen deficiency or pH imbalance.",
+        "tips": ["Most plants prefer pH 6.0-7.0", "Follow fertilizer instructions carefully", "Consider slow-release fertilizer"],
+        "warningNote": "Over-fertilizing can burn roots and worsen problems"
+      }
+    ]
+  },
+  {
+    "title": "Smartphone Battery Draining Fast",
+    "category": "Electronics",
+    "problem": "Phone battery depletes much faster than normal usage would suggest",
+    "difficulty": "Easy",
+    "estimatedTime": "20-30 minutes",
+    "toolsRequired": ["Charger", "Phone settings access"],
+    "tags": ["smartphone", "battery", "mobile", "power"],
+    "isPremium": false,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Battery Usage",
+        "description": "Go to Settings > Battery to see which apps are using the most power. Identify unusual usage.",
+        "tips": ["Look for apps using >20% when not heavily used", "Note background activity", "Check screen time"],
+        "warningNote": "Force-closing all apps frequently can actually use more battery"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Adjust Display Settings",
+        "description": "Reduce screen brightness and timeout. Disable live wallpapers and minimize widgets.",
+        "tips": ["Use auto-brightness", "Set timeout to 30-60 seconds", "Use dark mode if available"],
+        "warningNote": "Extremely low brightness can strain your eyes"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Manage Connectivity",
+        "description": "Turn off WiFi, Bluetooth, and location services when not needed. Disable unnecessary notifications.",
+        "tips": ["Use airplane mode in low signal areas", "Turn off push email", "Limit background app refresh"],
+        "warningNote": "Some location services are needed for emergency services"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Update and Restart",
+        "description": "Install app and system updates. Restart phone to clear temporary files and refresh system.",
+        "tips": ["Update overnight on WiFi", "Restart weekly", "Clear cache of problem apps"],
+        "warningNote": "Major updates may temporarily affect battery life"
+      }
+    ]
+  },
+  {
+    "title": "Air Conditioner Not Cooling",
+    "category": "Home Repair",
+    "problem": "AC unit runs but doesn't cool the room effectively or at all",
+    "difficulty": "Medium",
+    "estimatedTime": "60-90 minutes",
+    "toolsRequired": ["New air filter", "Garden hose", "Coil cleaner"],
+    "tags": ["air conditioning", "cooling", "HVAC", "summer"],
+    "isPremium": true,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Replace Air Filter",
+        "description": "Check and replace dirty air filter. Clogged filters restrict airflow and reduce cooling efficiency.",
+        "tips": ["Check filter monthly", "Note airflow direction arrow", "Buy correct size"],
+        "warningNote": "Turn off unit before changing filter"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Thermostat Settings",
+        "description": "Verify thermostat is set to 'Cool' mode and temperature is set lower than current room temp.",
+        "tips": ["Try lowering setting by 5 degrees", "Check battery if digital", "Ensure nothing blocks sensor"],
+        "warningNote": "Setting too low won't cool faster but wastes energy"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Clean Outside Unit",
+        "description": "Turn off power and clean outdoor condenser coils. Remove debris and wash with garden hose.",
+        "tips": ["Clear 2 feet around unit", "Spray from inside out", "Straighten bent fins carefully"],
+        "warningNote": "Always turn off power at breaker before cleaning"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Check Refrigerant Lines",
+        "description": "Inspect lines for ice buildup or damage. Ice indicates possible refrigerant leak or airflow issues.",
+        "tips": ["Ice means turn off unit immediately", "Check for oil stains (leak signs)", "Insulation should be intact"],
+        "warningNote": "Refrigerant handling requires professional certification"
+      }
+    ]
+  },
+  {
+    "title": "Cat Litter Box Problems",
+    "category": "Pet Care",
+    "problem": "Cat is avoiding the litter box or having accidents outside it",
+    "difficulty": "Easy",
+    "estimatedTime": "30 minutes setup, ongoing maintenance",
+    "toolsRequired": ["Fresh litter", "Cleaning supplies", "Additional litter box"],
+    "tags": ["cat", "litter box", "behavior", "hygiene"],
+    "isPremium": false,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean Thoroughly",
+        "description": "Empty, scrub, and disinfect litter box completely. Cats are very sensitive to odors and cleanliness.",
+        "tips": ["Use unscented soap", "Rinse thoroughly", "Dry completely before refilling"],
+        "warningNote": "Avoid ammonia-based cleaners - they smell like cat urine"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Check Litter Preferences",
+        "description": "Try different litter types if cat seems to avoid current type. Most cats prefer unscented, clumping litter.",
+        "tips": ["Gradual transition over week", "Maintain 2-3 inch depth", "Scoop daily"],
+        "warningNote": "Sudden changes can cause more avoidance"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Evaluate Box Location",
+        "description": "Ensure box is in quiet, accessible location away from food and water. Add additional boxes if needed.",
+        "tips": ["Rule: one box per cat plus one extra", "Avoid high-traffic areas", "Easy escape routes"],
+        "warningNote": "Never place box near food or in completely enclosed spaces"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Rule Out Medical Issues",
+        "description": "If problems persist, consult veterinarian to rule out urinary tract infections or other health issues.",
+        "tips": ["Note frequency and location of accidents", "Monitor for straining or blood", "Keep detailed log"],
+        "warningNote": "Medical issues require prompt veterinary attention"
+      }
+    ]
+  },
+  {
+    "title": "Garbage Disposal Jammed",
+    "category": "Home Repair",
+    "problem": "Garbage disposal hums but doesn't grind, or makes grinding noises",
+    "difficulty": "Medium",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Allen wrench", "Flashlight", "Tongs", "Reset button"],
+    "tags": ["kitchen", "disposal", "plumbing", "appliance"],
+    "isPremium": false,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Safety and Power Off",
+        "description": "Turn off disposal switch and disconnect power at circuit breaker. Never put hands in disposal.",
+        "tips": ["Use flashlight to see inside", "Wait for unit to stop completely", "Have reset button location ready"],
+        "warningNote": "NEVER put hands inside disposal even when off"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Remove Visible Obstructions",
+        "description": "Use tongs or needle-nose pliers to remove visible objects like utensils, bones, or large food pieces.",
+        "tips": ["Work from above only", "Remove all visible debris", "Check for small objects"],
+        "warningNote": "Don't use your hands even with power off"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Manually Turn Impellers",
+        "description": "Insert Allen wrench in bottom center of unit and turn clockwise to free stuck impellers.",
+        "tips": ["Turn both directions", "Should move freely when unjammed", "Remove wrench before testing"],
+        "warningNote": "If wrench won't turn, don't force it"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Reset and Test",
+        "description": "Press reset button on bottom of unit, restore power, run cold water, then test disposal.",
+        "tips": ["Always run cold water when using", "Test with no debris inside first", "Listen for normal operation"],
+        "warningNote": "If it jams again immediately, there may be more debris"
+      }
+    ]
+  }
+]

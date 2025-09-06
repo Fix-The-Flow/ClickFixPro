@@ -1,0 +1,646 @@
+[
+  {
+    "title": "Toilet Won't Stop Running",
+    "category": "DIY & Home",
+    "problem": "Your toilet keeps running water continuously after flushing, wasting water and money",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Pliers", "New flapper or chain (possibly)"],
+    "tags": ["toilet", "plumbing", "water", "running"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A running toilet is like a leaky faucet that forgot to turn off! 🚽 Don't worry - most toilet fixes are surprisingly simple. Let's stop that water waste and save you money!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Chain Length",
+        "description": "Remove the toilet tank lid and ensure the chain connecting the flush handle to the flapper is the right length - not too tight or too loose.",
+        "tips": ["Chain should have slight slack when flapper is closed", "Adjust by moving chain to different holes in the arm", "Replace if chain is broken"],
+        "warningNote": "Be careful not to drop small parts into the toilet bowl",
+        "severity": "low",
+        "mascotTip": "The chain is like your toilet's puppet string! 🎭 If it's too tight, the flapper can't close. Too loose, and it won't lift properly. Goldilocks had the right idea - it needs to be just right!"
+      }
+    ]
+  },
+  {
+    "title": "Bread Won't Rise",
+    "category": "Cooking & Kitchen",
+    "problem": "Your homemade bread dough isn't rising, leaving you with dense, flat loaves",
+    "difficulty": "Medium",
+    "estimatedTime": "2-6 hours (including rise time)",
+    "toolsRequired": ["Fresh yeast", "Thermometer", "Warm location"],
+    "tags": ["bread", "baking", "yeast", "rising"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Bread making is part science, part magic! 🍞✨ When dough won't rise, it's usually the yeast having a bad day. Let's figure out what's going on and get that dough fluffy!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Test Your Yeast",
+        "description": "Mix a small amount of yeast with warm water (100-110°F) and a pinch of sugar. It should foam within 5-10 minutes.",
+        "tips": ["Water too hot kills yeast", "Water too cold won't activate it", "Fresh yeast should smell pleasant, not sour"],
+        "warningNote": "Expired yeast won't work no matter what you do - check expiration dates",
+        "severity": "medium",
+        "mascotTip": "Yeast are tiny living creatures that need the perfect spa conditions! 🛁 Too hot and you'll cook them, too cold and they'll just sleep. Think baby bath water temperature!"
+      }
+    ]
+  },
+  {
+    "title": "Computer Running Very Slowly",
+    "category": "Electronics",
+    "problem": "Your computer takes forever to start up, open programs, or complete simple tasks",
+    "difficulty": "Medium",
+    "estimatedTime": "1-3 hours",
+    "toolsRequired": ["Access to computer settings", "External storage (optional)"],
+    "tags": ["computer", "slow", "performance", "cleanup"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A slow computer is like a cluttered closet - everything takes forever to find! 🐌💻 Let's declutter and speed things up. Your computer will thank you!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Available Storage Space",
+        "description": "Ensure you have at least 10-15% of your hard drive space free. Full drives dramatically slow down computers.",
+        "tips": ["Delete old downloads and temporary files", "Move photos/videos to external storage", "Empty trash/recycle bin"],
+        "warningNote": "Don't delete files you're unsure about - move them to external storage first",
+        "severity": "low",
+        "mascotTip": "Computers need breathing room just like we do! 🫁 When storage is full, your computer has to work extra hard to find space for new stuff. It's like trying to fit into jeans that are too tight!"
+      }
+    ]
+  },
+  {
+    "title": "Garden Plants Wilting Despite Watering",
+    "category": "Garden & Plants",
+    "problem": "Your outdoor plants look droopy and sad even though you've been watering them regularly",
+    "difficulty": "Easy",
+    "estimatedTime": "30-60 minutes assessment",
+    "toolsRequired": ["Garden trowel", "Mulch", "Shade cloth (optional)"],
+    "tags": ["garden", "wilting", "plants", "outdoor"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Plants can be as dramatic as teenagers sometimes! 🎭🌱 Just because they look thirsty doesn't mean they need more water. Let's detective work this mystery!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Soil Drainage",
+        "description": "Dig a small hole near the plant roots. If water pools and doesn't drain within a few hours, you have drainage issues.",
+        "tips": ["Poor drainage can cause root rot", "Add compost or sand to improve drainage", "Consider raised beds for problem areas"],
+        "warningNote": "Overwatering kills more plants than underwatering",
+        "severity": "medium",
+        "mascotTip": "Plants hate wet feet just like you do! 👠💧 If their roots are sitting in soggy soil, they can't breathe properly. Think of it like plant pneumonia!"
+      }
+    ]
+  },
+  {
+    "title": "Coffee Maker Not Brewing Properly",
+    "category": "Cooking & Kitchen",
+    "problem": "Your coffee maker is producing weak coffee, taking too long to brew, or not working at all",
+    "difficulty": "Easy",
+    "estimatedTime": "45-60 minutes",
+    "toolsRequired": ["White vinegar", "Water", "Coffee filters"],
+    "tags": ["coffee", "brewing", "appliance", "kitchen"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Bad coffee is a crime against humanity! ☕😱 But don't panic - most coffee maker issues are just mineral buildup being a party pooper. Let's fix this caffeinated crisis!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Descale Your Coffee Maker",
+        "description": "Run a mixture of equal parts white vinegar and water through a complete brew cycle, then run 2-3 cycles with just water to rinse.",
+        "tips": ["Do this monthly in hard water areas", "Use coffee maker cleaning solution if preferred", "Clean the carafe and filter basket separately"],
+        "warningNote": "Never use soap inside the coffee maker - it can leave residue that affects taste",
+        "severity": "low",
+        "mascotTip": "Mineral deposits are like tiny rock concerts in your coffee maker! 🎸 They love to party but really mess up the water flow. Vinegar is the bouncer that kicks them out!"
+      }
+    ]
+  },
+  {
+    "title": "Smartphone Battery Draining Fast",
+    "category": "Electronics",
+    "problem": "Your phone battery dies much faster than it used to, sometimes within hours of charging",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Phone settings access"],
+    "tags": ["phone", "battery", "drain", "mobile"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A dying battery is like being tired all the time - super frustrating! 🔋😴 Let's find those energy vampires hiding in your phone and send them packing!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Battery Usage Settings",
+        "description": "Go to Settings > Battery to see which apps are using the most power. Look for unexpected high usage.",
+        "tips": ["Close apps running in background", "Turn off location services for apps that don't need it", "Reduce screen brightness"],
+        "warningNote": "Some battery drain could indicate a failing battery that needs professional replacement",
+        "severity": "low",
+        "mascotTip": "Your phone's battery usage screen is like a detective's report! 🕵️ It tells you exactly which apps are being energy bullies. Time to ground the worst offenders!"
+      }
+    ]
+  },
+  {
+    "title": "Car Won't Start (Engine Won't Turn Over)",
+    "category": "Automotive",
+    "problem": "You turn the key or press the start button, but nothing happens - no engine sound at all",
+    "difficulty": "Medium",
+    "estimatedTime": "30-90 minutes",
+    "toolsRequired": ["Jumper cables", "Another vehicle", "Basic tools"],
+    "tags": ["car", "starting", "battery", "engine"],
+    "isPremium": false,
+    "severity": "high",
+    "mascotTip": "A car that won't start is like trying to wake up before coffee! ☕🚗 Usually it's just the battery taking a nap. Let's diagnose this and get you moving!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Dashboard Lights",
+        "description": "Turn the key to the 'on' position without starting. If dashboard lights are dim or don't come on, it's likely a dead battery.",
+        "tips": ["Headlights will also be dim or won't work", "Interior lights might be weak", "Radio won't turn on"],
+        "warningNote": "If you hear clicking sounds, don't keep trying to start - you might damage the starter",
+        "severity": "medium",
+        "mascotTip": "Your dashboard is like your car's mood ring! 💍✨ If the lights are dim or missing, your car is basically saying 'I'm too tired to wake up right now!'"
+      }
+    ]
+  },
+  {
+    "title": "Washing Machine Won't Drain",
+    "category": "DIY & Home",
+    "problem": "Your washing machine finishes the cycle but clothes are sitting in dirty water",
+    "difficulty": "Medium",
+    "estimatedTime": "45-90 minutes",
+    "toolsRequired": ["Towels", "Bucket", "Pliers", "Flashlight"],
+    "tags": ["washing machine", "drain", "plumbing", "appliance"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A washing machine that won't drain is like a bathtub with a clogged drain - everything just sits there getting soggy! 🛁 Let's unclog this situation!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Drain Filter",
+        "description": "Most washers have a small door at the front bottom. Open it and remove the filter to clean out lint, coins, and debris.",
+        "tips": ["Place towels down first - water will spill out", "Turn filter counterclockwise", "Clean filter under running water"],
+        "warningNote": "Turn off power to the washer before accessing the filter",
+        "severity": "low",
+        "mascotTip": "The drain filter is like your washing machine's belly button - it collects all sorts of weird stuff! 🪙🧦 You'd be amazed what adventures socks and coins have in there!"
+      }
+    ]
+  },
+  {
+    "title": "Houseplant Has Tiny Flying Bugs",
+    "category": "Garden & Plants",
+    "problem": "Small gnats or flies are hovering around your indoor plants and won't go away",
+    "difficulty": "Easy",
+    "estimatedTime": "30 minutes setup, 1-2 weeks treatment",
+    "toolsRequired": ["Yellow sticky traps", "Hydrogen peroxide", "Sand or perlite"],
+    "tags": ["plants", "bugs", "gnats", "indoor"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Fungus gnats are like tiny party crashers in your plant's soil! 🪰🎉 They're mostly just annoying, but let's send them packing so your plants can live in peace!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Let Soil Dry Out",
+        "description": "Allow the top inch of soil to completely dry between waterings. Fungus gnats thrive in constantly moist soil.",
+        "tips": ["Use your finger to test soil moisture", "Bottom watering can help", "Remove any standing water from saucers"],
+        "warningNote": "Don't let plants get completely bone dry - just the surface layer",
+        "severity": "low",
+        "mascotTip": "Fungus gnats love wet soil like kids love candy! 🍬 By letting things dry out a bit, you're basically taking away their favorite snack bar!"
+      }
+    ]
+  },
+  {
+    "title": "Garbage Disposal Smells Bad",
+    "category": "DIY & Home",
+    "problem": "Your kitchen garbage disposal has a persistent foul odor that won't go away",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Ice cubes", "Baking soda", "Vinegar", "Lemon peels"],
+    "tags": ["garbage disposal", "smell", "kitchen", "cleaning"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "A stinky garbage disposal is like having a grumpy troll living under your sink! 🧌 Let's freshen things up and make your kitchen smell like sunshine again! ☀️",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean with Ice and Salt",
+        "description": "Drop a handful of ice cubes and coarse salt into the disposal, run cold water, and turn it on for 30 seconds to scrub the blades.",
+        "tips": ["The ice helps sharpen blades while cleaning", "Salt acts as an abrasive", "Always use cold water with the disposal"],
+        "warningNote": "Never put your hand down the disposal, even when it's off",
+        "severity": "medium",
+        "mascotTip": "Ice cubes are like tiny janitors with scrub brushes! 🧊🧽 They bounce around cleaning all the gross stuff off the blades while sharpening them at the same time!"
+      }
+    ]
+  },
+  {
+    "title": "Air Conditioner Not Cooling",
+    "category": "DIY & Home",
+    "problem": "Your AC is running but not producing cold air, or the air isn't as cold as it should be",
+    "difficulty": "Easy",
+    "estimatedTime": "30-60 minutes",
+    "toolsRequired": ["New air filter", "Garden hose", "Vacuum cleaner"],
+    "tags": ["air conditioning", "cooling", "hvac", "temperature"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "An AC that's not cooling is like wearing a winter coat in summer - everything's working, but it's not doing what you need! 🥵❄️ Let's get that cool air flowing again!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Replace the Air Filter",
+        "description": "Check your HVAC filter and replace it if it's dirty or clogged. A dirty filter restricts airflow and reduces cooling efficiency.",
+        "tips": ["Check filter monthly during heavy use", "Note the size before shopping", "Cheap fiberglass filters work fine for most homes"],
+        "warningNote": "Turn off the AC system before changing the filter",
+        "severity": "low",
+        "mascotTip": "Your air filter is like your AC's lungs! 🫁 When it gets clogged with dust and pet hair, your poor AC can barely breathe, let alone cool your house!"
+      }
+    ]
+  },
+  {
+    "title": "Door Handle Is Loose or Wobbly",
+    "category": "DIY & Home",
+    "problem": "Your door handle wiggles, feels loose, or is difficult to turn properly",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["Screwdriver set", "Allen wrenches"],
+    "tags": ["door", "handle", "hardware", "repair"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "A wobbly door handle is like a loose tooth - annoying and gets worse if you ignore it! 🦷🚪 Let's tighten things up before it becomes a real problem!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Locate the Set Screws",
+        "description": "Look for small screws on the neck of the handle or hidden under decorative plates. These often loosen over time with regular use.",
+        "tips": ["Some screws may be hidden under small caps", "Use the right size screwdriver to avoid stripping", "Tighten gradually - don't over-tighten"],
+        "warningNote": "Over-tightening can crack the handle or strip the threads",
+        "severity": "low",
+        "mascotTip": "Set screws are like tiny ninjas - they hide and cause trouble when you least expect it! 🥷 Once you find them, a little tightening usually fixes everything!"
+      }
+    ]
+  },
+  {
+    "title": "Laptop Overheating and Shutting Down",
+    "category": "Electronics",
+    "problem": "Your laptop gets extremely hot and randomly shuts down to protect itself from damage",
+    "difficulty": "Medium",
+    "estimatedTime": "1-2 hours",
+    "toolsRequired": ["Compressed air", "Small screwdrivers", "Soft brush"],
+    "tags": ["laptop", "overheating", "cooling", "maintenance"],
+    "isPremium": true,
+    "severity": "medium",
+    "mascotTip": "An overheating laptop is like a person with a fever - it needs to cool down before it can work properly! 🌡️💻 Let's give your laptop some breathing room!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean the Air Vents",
+        "description": "Use compressed air to blow dust and debris out of the laptop's cooling vents. This is often the main cause of overheating.",
+        "tips": ["Turn off and unplug laptop first", "Hold fans still while blowing air to prevent damage", "Work from multiple angles"],
+        "warningNote": "Don't let the fans spin too fast from compressed air - it can damage bearings",
+        "severity": "medium",
+        "mascotTip": "Laptop vents are like tiny chimneys that get clogged with dust bunnies! 🐰💨 When they can't breathe, your laptop gets as hot as a pizza oven!"
+      }
+    ]
+  },
+  {
+    "title": "Microwave Turntable Won't Spin",
+    "category": "Cooking & Kitchen",
+    "problem": "Your microwave heats food but the glass plate doesn't rotate, causing uneven heating",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["Dish soap", "Soft cloth"],
+    "tags": ["microwave", "turntable", "appliance", "kitchen"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "A microwave with a stuck turntable is like a merry-go-round that forgot how to go round! 🎠 Usually it's just gunk getting in the way of the fun!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean the Track and Roller",
+        "description": "Remove the glass plate and plastic roller ring. Clean both pieces and the circular track in the microwave with warm soapy water.",
+        "tips": ["Check for food debris in the track", "Make sure roller wheels move freely", "Dry everything completely before reassembling"],
+        "warningNote": "Never run the microwave without the turntable - it can damage the unit",
+        "severity": "low",
+        "mascotTip": "The turntable track is like a tiny race car circuit! 🏎️ When crumbs and spills build up, it's like having debris on the track - everything comes to a grinding halt!"
+      }
+    ]
+  },
+  {
+    "title": "Paint Is Peeling Off Walls",
+    "category": "DIY & Home",
+    "problem": "Paint is flaking, bubbling, or peeling away from your walls in patches",
+    "difficulty": "Medium",
+    "estimatedTime": "2-6 hours depending on area",
+    "toolsRequired": ["Putty knife", "Sandpaper", "Primer", "Paint"],
+    "tags": ["paint", "walls", "peeling", "repair"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Peeling paint is like old wallpaper that's tired of hanging around! 🎨 Don't worry - with a little prep work, we can make those walls look fresh and happy again!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Remove Loose Paint",
+        "description": "Use a putty knife to gently scrape away all loose and flaking paint. Sand rough edges to create a smooth transition.",
+        "tips": ["Work carefully to avoid gouging the wall", "Use medium-grit sandpaper for smoothing", "Clean away all dust before priming"],
+        "warningNote": "If your house was built before 1978, test for lead paint before scraping",
+        "severity": "high",
+        "mascotTip": "Scraping paint is like peeling a really stubborn sticker! 🏷️ Take your time and be gentle - you want to remove the old stuff without damaging what's underneath!"
+      }
+    ]
+  },
+  {
+    "title": "Bike Chain Keeps Falling Off",
+    "category": "Sports & Recreation",
+    "problem": "Your bicycle chain slips off the gears frequently while riding, making it difficult to pedal",
+    "difficulty": "Medium",
+    "estimatedTime": "30-60 minutes",
+    "toolsRequired": ["Bike lubricant", "Allen wrenches", "Chain tool"],
+    "tags": ["bicycle", "chain", "gears", "maintenance"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A bike chain that keeps falling off is like shoelaces that won't stay tied - super annoying! 🚴‍♀️👟 Let's get your ride smooth and reliable again!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Chain Tension",
+        "description": "The chain should have slight slack but not be so loose that it falls off easily. Adjust rear wheel position if needed.",
+        "tips": ["For bikes with derailleurs, check derailleur adjustment", "Single-speed bikes may need wheel position adjustment", "Chain should move smoothly without binding"],
+        "warningNote": "Too tight a chain can damage drivetrain components",
+        "severity": "medium",
+        "mascotTip": "Chain tension is like the Goldilocks principle - not too tight, not too loose, but just right! 🐻 Too loose and it falls off, too tight and everything wears out faster!"
+      }
+    ]
+  },
+  {
+    "title": "Slow Draining Bathroom Sink",
+    "category": "DIY & Home",
+    "problem": "Water drains very slowly from your bathroom sink, often backing up during use",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Plunger", "Wire coat hanger", "Baking soda", "Vinegar"],
+    "tags": ["sink", "drain", "bathroom", "plumbing"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "A slow bathroom drain is usually just hair having a party and forgetting to leave! 💇‍♀️🎉 Let's crash this hair party and get your water flowing freely again!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Remove Visible Hair and Debris",
+        "description": "Pull up the drain stopper if possible and remove any hair or soap buildup you can see. Use a straightened coat hanger to fish out clogs.",
+        "tips": ["Wear gloves for this task", "Pull straight up on most stoppers", "Bend a small hook in the coat hanger"],
+        "warningNote": "Be gentle when removing stoppers - some are threaded and need to be unscrewed",
+        "severity": "low",
+        "mascotTip": "Hair loves to tangle up with soap and create little drain monsters! 👹 Once you evict these slimy squatters, everything flows much better!"
+      }
+    ]
+  },
+  {
+    "title": "House Plants Getting Brown Leaf Tips",
+    "category": "Garden & Plants",
+    "problem": "The tips of your houseplant leaves are turning brown and crispy despite proper watering",
+    "difficulty": "Easy",
+    "estimatedTime": "30 minutes assessment, ongoing care changes",
+    "toolsRequired": ["Spray bottle", "Distilled water", "Scissors"],
+    "tags": ["plants", "brown tips", "humidity", "indoor"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Brown leaf tips are like chapped lips for plants! 👄🌿 They're usually just asking for a humidity spa day. Let's give your green friends some TLC!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Increase Humidity",
+        "description": "Most houseplants prefer 40-50% humidity. Use a humidifier, pebble tray with water, or group plants together to increase local humidity.",
+        "tips": ["Misting can help but don't overdo it", "Bathrooms often have good humidity", "Check if your plant prefers high humidity"],
+        "warningNote": "Too much misting can cause fungal problems - focus on ambient humidity",
+        "severity": "low",
+        "mascotTip": "Plants from tropical areas are like tourists who miss the beach! 🏖️ They get homesick for that humid, tropical feeling. Let's give them a mini vacation!"
+      }
+    ]
+  },
+  {
+    "title": "Ice Maker Not Making Ice",
+    "category": "DIY & Home",
+    "problem": "Your refrigerator's ice maker has stopped producing ice or makes very little ice",
+    "difficulty": "Easy",
+    "estimatedTime": "30-60 minutes",
+    "toolsRequired": ["Warm water", "Soft cloth", "Hair dryer (optional)"],
+    "tags": ["refrigerator", "ice maker", "appliance", "kitchen"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "An ice maker on strike is like a frozen treat factory that forgot how to freeze! 🧊🏭 Let's troubleshoot this chilly situation and get those cubes rolling again!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Water Filter",
+        "description": "A clogged water filter can reduce water flow to the ice maker. Replace the filter if it's been more than 6 months or if water flow is slow.",
+        "tips": ["Filter location varies by refrigerator model", "Reset the filter light after replacement", "Flush new filters before using ice"],
+        "warningNote": "Turn off ice maker before working on water connections",
+        "severity": "low",
+        "mascotTip": "Water filters are like coffee filters for your ice! ☕🧊 When they get clogged, it's like trying to drink through a straw with a knot in it!"
+      }
+    ]
+  },
+  {
+    "title": "Ceiling Fan Wobbles When Running",
+    "category": "DIY & Home",
+    "problem": "Your ceiling fan vibrates, wobbles, or makes noise when operating at any speed",
+    "difficulty": "Medium",
+    "estimatedTime": "45-90 minutes",
+    "toolsRequired": ["Screwdriver", "Level", "Balancing kit", "Ladder"],
+    "tags": ["ceiling fan", "wobble", "balance", "electrical"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A wobbly ceiling fan is like a dancer with two left feet - it just can't find its rhythm! 💃 Let's help your fan find its balance and spin smoothly!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check All Mounting Screws",
+        "description": "Turn off power and check that all screws connecting the fan to the ceiling mount and motor housing are tight.",
+        "tips": ["Use appropriate ladder safety", "Check blade attachment screws too", "Don't over-tighten - can strip threads"],
+        "warningNote": "Always turn off power at the breaker before working on ceiling fans",
+        "severity": "high",
+        "mascotTip": "Loose screws in a ceiling fan are like untied shoelaces on a runner - everything goes wonky! 👟 A little tightening usually fixes most wobble issues!"
+      }
+    ]
+  },
+  {
+    "title": "Car Radio/Stereo Not Working",
+    "category": "Automotive",
+    "problem": "Your car's radio won't turn on, has no sound, or displays error messages",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Owner's manual", "Small fuse puller"],
+    "tags": ["car", "radio", "stereo", "electronics"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "A silent car stereo makes for very boring road trips! 🎵🚗 Usually it's just a simple electrical hiccup. Let's get your tunes back on track!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Radio Fuse",
+        "description": "Locate your car's fuse box (usually under dashboard or hood) and check the radio/stereo fuse using the diagram on the fuse box cover.",
+        "tips": ["Replace fuse with exact same amperage", "If new fuse blows immediately, there's a bigger problem", "Keep spare fuses in glove compartment"],
+        "warningNote": "Never use a higher amperage fuse - it can cause electrical fires",
+        "severity": "medium",
+        "mascotTip": "Car fuses are like little electrical bodyguards! 🛡️ When something goes wrong, they sacrifice themselves to protect the expensive stuff. Heroes, really!"
+      }
+    ]
+  },
+  {
+    "title": "Lawn Mower Won't Start",
+    "category": "Garden & Plants",
+    "problem": "Your gas-powered lawn mower won't start despite pulling the cord multiple times",
+    "difficulty": "Medium",
+    "estimatedTime": "45-90 minutes",
+    "toolsRequired": ["Fresh gas", "Spark plug wrench", "Oil", "New spark plug"],
+    "tags": ["lawn mower", "engine", "starting", "maintenance"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A lawn mower that won't start is like a car that's too sleepy to wake up! 😴🚜 Usually it just needs some fresh fuel and maybe a little mechanical coffee (aka maintenance)!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Fuel and Oil Levels",
+        "description": "Ensure there's fresh gasoline in the tank (not older than 30 days) and check that oil level is adequate on the dipstick.",
+        "tips": ["Old gas can clog fuel system", "Use fuel stabilizer for seasonal storage", "Never run with low oil - can destroy engine"],
+        "warningNote": "Never add oil to a hot engine - let it cool first",
+        "severity": "high",
+        "mascotTip": "Old gasoline is like stale coffee - it just doesn't have the kick anymore! ☕ Fresh fuel and proper oil levels are like a good breakfast for your mower!"
+      }
+    ]
+  },
+  {
+    "title": "Smoke Detector Keeps Beeping",
+    "category": "DIY & Home",
+    "problem": "Your smoke detector chirps or beeps intermittently, even when there's no smoke",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["9V battery or batteries", "Ladder", "Vacuum cleaner"],
+    "tags": ["smoke detector", "beeping", "battery", "safety"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A beeping smoke detector is like an alarm clock that forgot what time it is! ⏰🚨 Usually it's just asking for a battery snack or a dust cleaning!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Replace the Battery",
+        "description": "Remove the detector from its mount and replace the battery with a fresh one, even if the old one seems okay.",
+        "tips": ["Test the detector after battery replacement", "Replace batteries annually", "Keep spare batteries on hand"],
+        "warningNote": "Never disable a smoke detector - replace it immediately if it's malfunctioning",
+        "severity": "high",
+        "mascotTip": "Smoke detectors are your home's guardian angels! 👼 When they chirp, they're just saying 'Hey, I need a fresh battery to keep protecting you!' Don't ignore their pleas!"
+      }
+    ]
+  },
+  {
+    "title": "Printer Paper Keeps Jamming",
+    "category": "Electronics",
+    "problem": "Your printer frequently gets paper jams, stopping print jobs and requiring manual intervention",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Clean paper", "Lint-free cloth", "Compressed air"],
+    "tags": ["printer", "paper jam", "office", "maintenance"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Paper jams are like traffic jams in your printer's paper highway! 🚗📄 Usually it's just a matter of clearing the road and making sure everyone follows the rules!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Paper Quality and Loading",
+        "description": "Use fresh, undamaged paper and ensure it's loaded correctly without overfilling the tray. Fan paper before loading to prevent sticking.",
+        "tips": ["Don't overfill paper trays", "Adjust guides to paper width", "Store paper in dry location"],
+        "warningNote": "Remove all loose paper pieces before attempting to print again",
+        "severity": "low",
+        "mascotTip": "Paper is like potato chips - it sticks together when humid and breaks when too dry! 🥔 Fresh, properly stored paper makes your printer much happier!"
+      }
+    ]
+  },
+  {
+    "title": "Cat Scratching Furniture",
+    "category": "Pet Care",
+    "problem": "Your cat is destroying your furniture, curtains, or carpet with excessive scratching",
+    "difficulty": "Medium",
+    "estimatedTime": "2-4 weeks behavior modification",
+    "toolsRequired": ["Scratching posts", "Double-sided tape", "Catnip", "Nail trimmers"],
+    "tags": ["cat", "scratching", "behavior", "furniture"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Cats scratch because they HAVE to - it's like humans needing to stretch! 🐱💅 We just need to give them better options than your favorite couch!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Provide Appropriate Scratching Posts",
+        "description": "Place tall, sturdy scratching posts near the furniture your cat currently targets. Try different materials like sisal, cardboard, or carpet.",
+        "tips": ["Posts should be taller than your cat can stretch", "Place near sleeping areas", "Reward cat for using posts"],
+        "warningNote": "Never punish scratching - redirect to appropriate surfaces instead",
+        "severity": "low",
+        "mascotTip": "Think of scratching posts as your cat's personal gym equipment! 🏋️‍♀️ They need to work out their claws and stretch their muscles - just like we need our yoga mats!"
+      }
+    ]
+  },
+  {
+    "title": "Electric Outlet Not Working",
+    "category": "DIY & Home",
+    "problem": "One or more electrical outlets in your home have stopped working completely",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["Circuit tester", "Flashlight"],
+    "tags": ["electrical", "outlet", "circuit", "safety"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "A dead outlet is like a car that won't start - could be simple or serious! 🔌⚡ Let's check the easy stuff first before calling in the electrical cavalry!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check the Circuit Breaker",
+        "description": "Go to your electrical panel and look for any tripped breakers (they'll be in a middle position or have flipped to 'off').",
+        "tips": ["Reset by pushing fully to 'off' then back to 'on'", "If it trips again immediately, there's a bigger problem", "Label breakers if they aren't already"],
+        "warningNote": "If breakers keep tripping, call an electrician - there may be a dangerous fault",
+        "severity": "high",
+        "mascotTip": "Circuit breakers are like electrical babysitters! 👶⚡ When they sense danger, they shut everything down to keep everyone safe. Sometimes they just need a gentle reset!"
+      }
+    ]
+  },
+  {
+    "title": "Dishwasher Leaves Spots on Dishes",
+    "category": "DIY & Home",
+    "problem": "Your dishwasher cleans dishes but leaves water spots, film, or residue on glasses and dishes",
+    "difficulty": "Easy",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": ["Rinse aid", "White vinegar", "Dishwasher cleaner"],
+    "tags": ["dishwasher", "spots", "residue", "kitchen"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Spotty dishes are like having a shower that doesn't rinse off the soap properly! 🚿✨ Usually it's just a matter of helping your dishwasher do a better rinse job!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Fill the Rinse Aid Dispenser",
+        "description": "Check and fill the rinse aid dispenser in your dishwasher. This helps water sheet off dishes instead of forming spots as it dries.",
+        "tips": ["Adjust rinse aid setting if spots persist", "Use vinegar as natural rinse aid alternative", "Don't overfill - can cause excessive sudsing"],
+        "warningNote": "Too much rinse aid can cause cloudy film - adjust settings accordingly",
+        "severity": "low",
+        "mascotTip": "Rinse aid is like conditioner for your dishes! 💆‍♀️ It helps water slide right off instead of clinging around and leaving those annoying water spots!"
+      }
+    ]
+  },
+  {
+    "title": "Computer Keyboard Keys Sticking",
+    "category": "Electronics",
+    "problem": "Individual keys on your keyboard are sticking, not responding, or typing multiple letters",
+    "difficulty": "Easy",
+    "estimatedTime": "30-60 minutes",
+    "toolsRequired": ["Compressed air", "Cotton swabs", "Isopropyl alcohol"],
+    "tags": ["keyboard", "computer", "keys", "cleaning"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Sticky keys are like having peanut butter on your fingers while trying to type! 🥜⌨️ Usually just crumbs and dust having a party under the keys!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean Around and Under Keys",
+        "description": "Use compressed air to blow out debris from around the keys. For mechanical keyboards, you can remove individual keys for deeper cleaning.",
+        "tips": ["Turn keyboard upside down and shake gently first", "Use keycap puller tool if available", "Take photo of layout before removing keys"],
+        "warningNote": "Be very careful removing laptop keys - they break easily and are expensive to replace",
+        "severity": "medium",
+        "mascotTip": "Keyboards collect more crumbs than a toddler's car seat! 🍪 A good cleaning is like giving your keyboard a spa day - everything works so much better afterwards!"
+      }
+    ]
+  }
+]

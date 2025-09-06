@@ -1,0 +1,208 @@
+[
+  {
+    "title": "Cat Won't Use Litter Box",
+    "category": "Pet Care",
+    "problem": "Your cat is avoiding the litter box and having accidents around the house",
+    "difficulty": "Easy",
+    "estimatedTime": "30 minutes setup, ongoing maintenance",
+    "toolsRequired": ["New litter", "Cleaning supplies", "Extra litter boxes"],
+    "tags": ["cat", "litter", "behavior", "hygiene"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Don't worry, pet parent! Most litter box issues are easy fixes. Your kitty isn't being naughty - they're just trying to tell you something! Let's solve this together. 🐱💕",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Rule Out Medical Issues",
+        "description": "Schedule a vet visit to ensure your cat doesn't have a urinary tract infection or other health problem causing the behavior.",
+        "tips": ["UTIs are common in cats", "Note frequency and location of accidents", "Bring a urine sample if possible"],
+        "warningNote": "Never punish a cat for litter box accidents - there's always an underlying reason",
+        "severity": "high",
+        "mascotTip": "First things first - let's make sure your furry friend is feeling okay! Health issues are the #1 cause of litter box problems. Better safe than sorry! 🏥"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Deep Clean the Litter Box",
+        "description": "Completely empty and scrub the litter box with unscented soap. Rinse thoroughly and dry completely.",
+        "tips": ["Use enzyme cleaners for odor elimination", "Avoid ammonia-based cleaners", "Replace old boxes if plastic is scratched"],
+        "warningNote": "Cats have incredibly sensitive noses - any lingering odors can cause avoidance",
+        "severity": "low",
+        "mascotTip": "Time for a spa day for the litter box! Your cat's nose is 14 times stronger than yours, so what seems clean to us might still smell icky to them. Let's make it perfect! ✨"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Try Different Litter Types",
+        "description": "Experiment with unscented, clumping clay litter. Most cats prefer fine-grain textures similar to sand.",
+        "tips": ["Introduce new litter gradually", "Avoid scented or crystal litters initially", "Keep litter 2-3 inches deep"],
+        "warningNote": "Sudden litter changes can cause more avoidance - transition slowly",
+        "severity": "low",
+        "mascotTip": "Cats are picky about their bathroom experience - just like us! Think of it as finding the perfect toilet paper. Most kitties love the feel of fine, sandy litter between their toes. 🏖️"
+      }
+    ]
+  },
+  {
+    "title": "Dog Pulling on Leash",
+    "category": "Pet Care", 
+    "problem": "Your dog pulls constantly during walks, making the experience stressful for both of you",
+    "difficulty": "Medium",
+    "estimatedTime": "2-4 weeks of consistent training",
+    "toolsRequired": ["Proper collar or harness", "High-value treats", "Patience"],
+    "tags": ["dog", "training", "walking", "behavior"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "Walking should be fun for both of you! Your pup isn't trying to be difficult - they're just excited about the world. With patience and consistency, we'll turn this into enjoyable bonding time! 🚶‍♀️🐕",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Choose the Right Equipment",
+        "description": "Use a front-clip harness or head collar that discourages pulling by redirecting your dog's forward momentum.",
+        "tips": ["Avoid choke or prong collars", "Ensure proper fit - you should fit 2 fingers under the harness", "Let your dog get used to new equipment at home first"],
+        "warningNote": "Never use punishment-based training methods - they can increase anxiety and aggression",
+        "severity": "medium",
+        "mascotTip": "Think of this as getting your pup the right 'walking outfit'! A front-clip harness works like power steering for dogs - it makes guiding them so much easier! 🦮"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Practice 'Stop and Wait'",
+        "description": "The moment your dog starts pulling, stop moving completely. Wait until they return to your side or the leash becomes loose, then praise and continue.",
+        "tips": ["Be absolutely consistent - every single time", "Bring extra time for walks during training", "Use a happy, encouraging voice when they return"],
+        "warningNote": "This method requires patience - some dogs test boundaries for weeks before understanding",
+        "severity": "low",
+        "mascotTip": "You're becoming a human tree! 🌳 Dogs learn that pulling gets them nowhere, but staying close gets them everywhere they want to go. Your consistency is the key to success!"
+      }
+    ]
+  },
+  {
+    "title": "Car Makes Squealing Noise When Starting",
+    "category": "Automotive",
+    "problem": "Your car makes a high-pitched squealing or screeching sound when you start the engine",
+    "difficulty": "Medium", 
+    "estimatedTime": "45-90 minutes diagnosis",
+    "toolsRequired": ["Flashlight", "Basic tools", "Possibly new belt"],
+    "tags": ["car", "engine", "noise", "belt"],
+    "isPremium": false,
+    "severity": "medium",
+    "mascotTip": "That squealing sound is your car's way of asking for help! Don't worry - this is usually a simple fix. Let's get your ride purring like a happy cat again! 🚗😊",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Locate the Source of the Squeal",
+        "description": "Pop the hood and identify if the sound comes from the serpentine belt area, alternator, or other engine components.",
+        "tips": ["Have someone else start the car while you listen", "Use a stethoscope or long screwdriver to isolate sounds", "Look for obvious belt damage or looseness"],
+        "warningNote": "Keep hands and loose clothing away from moving parts while engine is running",
+        "severity": "high",
+        "mascotTip": "Time to play detective! 🔍 Most squealing comes from belts that are either loose, worn, or need adjustment. Think of it like a guitar string that needs tuning!"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Inspect the Serpentine Belt",
+        "description": "Check the belt for cracks, fraying, glazing, or missing pieces. A healthy belt should be flexible and have visible tread patterns.",
+        "tips": ["Look for shiny, glazed surfaces", "Check belt tension - should have about 1/2 inch play", "Note any missing chunks or deep cracks"],
+        "warningNote": "A broken serpentine belt will cause multiple systems to fail - replace immediately if damaged",
+        "severity": "high",
+        "mascotTip": "Your serpentine belt is like the superhero of your engine - it powers everything! If it looks tired and worn out, it's time for a replacement. Better safe than stranded! 🦸‍♂️"
+      }
+    ]
+  },
+  {
+    "title": "Houseplant Leaves Turning Yellow",
+    "category": "Garden & Plants",
+    "problem": "Your beloved houseplant's leaves are yellowing and possibly dropping off",
+    "difficulty": "Easy",
+    "estimatedTime": "20-30 minutes assessment, ongoing care adjustments", 
+    "toolsRequired": ["Moisture meter (or finger)", "Well-draining potting soil", "Appropriate fertilizer"],
+    "tags": ["plants", "indoor", "yellowing", "care"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Don't panic, plant parent! Yellow leaves are your plant's way of communicating. Most of the time, it's just asking for a small change in care. Let's help your green friend thrive! 🌱💚",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Soil Moisture",
+        "description": "Stick your finger 2 inches into the soil. Most yellowing is caused by overwatering - the soil should be moist but not waterlogged.",
+        "tips": ["Different plants have different water needs", "Check drainage holes for standing water", "Consider the season - plants need less water in winter"],
+        "warningNote": "Overwatering kills more houseplants than underwatering - when in doubt, wait",
+        "severity": "medium",
+        "mascotTip": "Your finger is the best moisture meter! 👆 Think of it like checking if cookies are done - you want moist but not soggy. Most plants prefer a 'wring-out-sponge' level of dampness!"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Evaluate Light Conditions",
+        "description": "Ensure your plant is getting appropriate light for its species. Too little light often causes yellowing from the bottom up.",
+        "tips": ["Most houseplants prefer bright, indirect light", "Rotate plants weekly for even growth", "Consider grow lights for dark spaces"],
+        "warningNote": "Sudden changes in light can shock plants - make adjustments gradually",
+        "severity": "low",
+        "mascotTip": "Plants are like people - some love sunbathing, others prefer shade! 🌞 Check your plant's 'personality' and give it the lighting it craves. A happy plant is a green plant!"
+      }
+    ]
+  },
+  {
+    "title": "Smartphone Screen Won't Turn On",
+    "category": "Electronics",
+    "problem": "Your phone appears to be on but the screen stays black, or it won't respond to touch",
+    "difficulty": "Easy",
+    "estimatedTime": "15-30 minutes",
+    "toolsRequired": ["Charger", "Computer (optional)", "Soft cloth"],
+    "tags": ["phone", "screen", "black", "repair"],
+    "isPremium": false,
+    "severity": "medium", 
+    "mascotTip": "A black screen doesn't mean your phone is gone forever! Like sometimes we need a good stretch after sitting too long, phones sometimes just need a proper restart. Let's wake it up! 📱⚡",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Force Restart Your Phone",
+        "description": "Perform a hard reset by holding specific button combinations for your phone model (usually power + volume down for 10-15 seconds).",
+        "tips": ["iPhone: Power + Volume Down", "Samsung: Power + Volume Down", "Look up your specific model if unsure"],
+        "warningNote": "This won't delete your data - it's like rebooting a computer",
+        "severity": "low",
+        "mascotTip": "Think of this as giving your phone some smelling salts! 💨 Sometimes the software just gets confused and needs a firm 'wake up call' to get back to normal!"
+      }
+    ]
+  },
+  {
+    "title": "Kitchen Sink Sprayer Not Working",
+    "category": "DIY & Home",
+    "problem": "Your kitchen sink's pull-out sprayer has low pressure, won't switch modes, or doesn't work at all",
+    "difficulty": "Easy",
+    "estimatedTime": "20-45 minutes",
+    "toolsRequired": ["Vinegar", "Old toothbrush", "Needle or paperclip", "Pliers"],
+    "tags": ["kitchen", "sink", "sprayer", "plumbing"],
+    "isPremium": false,
+    "severity": "low",
+    "mascotTip": "Sprayer troubles are usually just mineral buildup playing hide-and-seek in your faucet! No need to call a plumber yet - we can fix this with items from your kitchen! 🚿✨",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Clean the Sprayer Head",
+        "description": "Remove mineral deposits by soaking the sprayer head in white vinegar for 2-4 hours, then scrub with an old toothbrush.",
+        "tips": ["Use a plastic bag filled with vinegar secured with rubber band", "Poke individual holes with a needle", "Run water through after cleaning"],
+        "warningNote": "Be gentle with the sprayer mechanism - forcing it can cause permanent damage",
+        "severity": "low",
+        "mascotTip": "Mineral deposits are like tiny rock concerts happening in your sprayer holes! 🎸 Vinegar is the bouncer that kicks them out. Science is so cool!"
+      }
+    ]
+  },
+  {
+    "title": "WiFi Router Keeps Disconnecting",
+    "category": "Electronics", 
+    "problem": "Your internet connection drops frequently, requiring router restarts or device reconnections",
+    "difficulty": "Medium",
+    "estimatedTime": "1-2 hours troubleshooting",
+    "toolsRequired": ["Access to router", "Ethernet cable", "Computer or phone"],
+    "tags": ["wifi", "router", "internet", "connectivity"],
+    "isPremium": true,
+    "severity": "medium",
+    "mascotTip": "Intermittent WiFi is like having a friend who keeps hanging up on you! 📞 Don't worry - most connection issues have simple solutions. Let's get you back online reliably!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check for Overheating",
+        "description": "Feel if your router is hot to the touch. Overheating is a common cause of disconnections, especially in summer.",
+        "tips": ["Ensure router has proper ventilation", "Clean dust from vents", "Keep away from heat sources", "Consider a cooling fan"],
+        "warningNote": "Never use compressed air on a powered router - turn it off first",
+        "severity": "medium",
+        "mascotTip": "Routers are like little computers that get cranky when they're too hot! 🥵 Just like you might get sluggish on a hot day, routers need to stay cool to work their best!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "build": {
+    "builder": "nodejs",
+    "env": {
+      "NODE_VERSION": "18"
+    }
+  },
+  "deploy": {
+    "startCommand": "node server.js",
+    "healthcheckPath": "/api/health"
+  }
+}
